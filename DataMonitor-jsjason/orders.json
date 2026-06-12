@@ -1,0 +1,42 @@
+[
+  {
+    "createdAt": "2026-06-10 08:00:00",
+    "id": 1,
+    "orderNumber": "PO-2026-001",
+    "productName": "제품A",
+    "quantity": 100,
+    "status": "완료"
+  },
+  {
+    "createdAt": "2026-06-11 09:30:00",
+    "id": 2,
+    "orderNumber": "PO-2026-002",
+    "productName": "제품B",
+    "quantity": 50,
+    "status": "진행중"
+  },
+  {
+    "createdAt": "2026-06-11 14:00:00",
+    "id": 3,
+    "orderNumber": "PO-2026-003",
+    "productName": "제품C",
+    "quantity": 200,
+    "status": "진행중"
+  },
+  {
+    "createdAt": "2026-06-12 08:00:00",
+    "id": 4,
+    "orderNumber": "PO-2026-004",
+    "productName": "제품A",
+    "quantity": 75,
+    "status": "대기"
+  },
+  {
+    "createdAt": "2026-06-12 09:00:00",
+    "id": 5,
+    "orderNumber": "PO-2026-005",
+    "productName": "제품D",
+    "quantity": 30,
+    "status": "대기"
+  }
+]

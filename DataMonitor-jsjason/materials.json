@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "materialCode": "MAT-001",
+    "materialName": "원자재A",
+    "minStockQty": 100,
+    "status": "정상",
+    "stockQty": 500,
+    "unit": "kg"
+  },
+  {
+    "id": 2,
+    "materialCode": "MAT-002",
+    "materialName": "원자재B",
+    "minStockQty": 100,
+    "status": "부족",
+    "stockQty": 80,
+    "unit": "kg"
+  },
+  {
+    "id": 3,
+    "materialCode": "MAT-003",
+    "materialName": "부품X",
+    "minStockQty": 200,
+    "status": "정상",
+    "stockQty": 350,
+    "unit": "ea"
+  },
+  {
+    "id": 4,
+    "materialCode": "MAT-004",
+    "materialName": "부품Y",
+    "minStockQty": 50,
+    "status": "입고예정",
+    "stockQty": 10,
+    "unit": "ea"
+  },
+  {
+    "id": 5,
+    "materialCode": "MAT-005",
+    "materialName": "포장재A",
+    "minStockQty": 500,
+    "status": "정상",
+    "stockQty": 1200,
+    "unit": "장"
+  },
+  {
+    "id": 6,
+    "materialCode": "MAT-006",
+    "materialName": "원자재C",
+    "minStockQty": 150,
+    "status": "정상",
+    "stockQty": 430,
+    "unit": "kg"
+  },
+  {
+    "id": 7,
+    "materialCode": "MAT-007",
+    "materialName": "부품Z",
+    "minStockQty": 100,
+    "status": "재고없음",
+    "stockQty": 0,
+    "unit": "ea"
+  },
+  {
+    "id": 8,
+    "materialCode": "MAT-008",
+    "materialName": "포장재B",
+    "minStockQty": 300,
+    "status": "부족",
+    "stockQty": 120,
+    "unit": "장"
+  }
+]

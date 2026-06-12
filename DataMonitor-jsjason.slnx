@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="DataMonitor-jsjason/DataMonitor-jsjason.vcxproj" />
+  <Project Path="DataMonitor-jsjason/DataMonitor-jsjason.vcxproj" Id="8af3f21d-9898-42d5-bb31-1b6329d6992d" />
 </Solution>
